@@ -1,0 +1,11 @@
+
+# 忽略可执行文件与打包产物
+*.exe
+*.dll
+*.pdb
+*.obj
+
+# Python 缓存
+__pycache__/
+*.pyc
+
